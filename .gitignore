@@ -1,0 +1,16 @@
+/bin/
+/obj/
+/build/
+/out/
+/dumps/
+/evidence/
+/.vs/
+*.exe
+*.pdb
+*.obj
+*.iobj
+*.ipdb
+*.user
+*.suo
+*.log
+__pycache__/
