@@ -4,6 +4,8 @@ A standalone Windows x64 offset analysis utility written in C++20 for War Thunde
 
 **If you liked this, pls give it a STAR!**
 
+<div align="center"><img src="docs/screenshots/main-preview.png" width="100%" alt="WT Offset Dumper console preview" /></div>
+
 ## Overview
 
 The tool analyzes a local PE image using its embedded signature bank, identifies the input build by SHA-256, and exports structured analysis results. Optional live validation uses read-only process access. It does not write to the target process.
